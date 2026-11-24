@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Don Vinote",
+      "hasCanvas": false,
+      "bodyTextLen": 922,
+      "bodyTextHash": "ec3e7c158ad0dba73e32878870e4f34eadebbfb9dc5f488ea5c323a065db7d63",
+      "bodyTextPrefix": "Skip to content Don Vinote Home Features How to use Pricing Cont",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Don Vinote",
+      "hasCanvas": false,
+      "bodyTextLen": 880,
+      "bodyTextHash": "c84ddee9adfb67894e684629e11efc994ad13a1a143cdf20f9ea62c3bdc6a963",
+      "bodyTextPrefix": "Skip to content Open the app (opens in a new tab) Open menu Your",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
