@@ -893,6 +893,16 @@
   font-weight: 650;
   line-height: 1.35;
 }
+.plans-offer {
+  align-items: center;
+  margin: 0;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+}
+.plans-offer + .plans-offer { margin-top: 14px; }
+.plans-card > .plans-offer:first-of-type { margin-top: 16px; }
+.plans-offer .plans-sub { margin: 0 0 2px; }
+.plans-offer .plans-muted { margin: 0; }
 .plans-folds { display: flex; flex-direction: column; gap: 12px; margin-bottom: 48px; }
 .plans-fold { padding: 0; overflow: hidden; }
 .plans-fold-btn {
