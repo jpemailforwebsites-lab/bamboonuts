@@ -3,3 +3,8 @@ node_modules/
 .github_repo
 .env
 .env.*
+
+# Not part of the served site. Left out of the publish pack (50 MB limit).
+attachments/
+.vercel/
+screenshots/
