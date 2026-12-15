@@ -108,7 +108,7 @@ function PricingPage() {
               <h2>Free</h2>
               <p className="plans-price">$0</p>
             </div>
-            <p>1 block, up to 1,2 ha.</p>
+            <p>1 block, up to 1 ha.</p>
           </article>
 
           <article className="plans-card plans-slim">
