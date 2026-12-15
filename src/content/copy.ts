@@ -17,7 +17,7 @@ export const VIDEO_POSTER = "/videos/season-overview.jpg";
 export const CONTACT_EMAIL = "email@example.com";
 
 export const copy = {
-  siteName: "TerraVine",
+  siteName: "Don Vinote",
   nav: {
     primary: "Primary",
     skip: "Skip to content",
@@ -34,36 +34,36 @@ export const copy = {
     opensNewTab: "(opens in a new tab)",
   },
   footer: {
-    copyright: "© 2026 TerraVine",
+    copyright: "© 2026 Don Vinote",
     languages: "English first · Spanish next",
   },
   pages: {
     home: {
-      title: "TerraVine",
+      title: "Don Vinote",
       description:
-        "TerraVine reads your soil and petiole tests, tracks every vine, and tells you what your vineyard needs now.",
+        "Don Vinote reads your soil and petiole tests, tracks every vine, and tells you what your vineyard needs now.",
     },
     features: {
-      title: "Features · TerraVine",
+      title: "Features · Don Vinote",
       description:
         "Short videos of real tasks in the app. Each one takes under a minute.",
     },
     howTo: {
-      title: "App training · TerraVine",
+      title: "App training · Don Vinote",
       description:
         "Short films for setting up a field, walking vines, reading the plan, and sending an application.",
     },
     pricing: {
-      title: "Pricing · TerraVine",
-      description: "TerraVine plans are not priced yet.",
+      title: "Pricing · Don Vinote",
+      description: "Don Vinote plans are not priced yet.",
     },
     contact: {
-      title: "Contact · TerraVine",
-      description: "Write to TerraVine about your vineyard.",
+      title: "Contact · Don Vinote",
+      description: "Write to Don Vinote about your vineyard.",
     },
   },
   home: {
-    logoAlt: "TerraVine",
+    logoAlt: "Don Vinote",
     eyebrow: "Vineyard nutrition program",
     headline: "Your soil, your numbers, your decision.",
     lede: "Reads your soil and petiole tests and builds the season's nutrient budget, vine by vine.",
@@ -98,7 +98,7 @@ export const copy = {
       },
     ],
     allFeatures: "All features",
-    actionTitle: "See TerraVine in action",
+    actionTitle: "See Don Vinote in action",
     closeTitle: "The numbers are ready when you are.",
     closeBody: "Start free and build your plan from your own soil, vines, and stock.",
     /** Home demo. Titles, lines, and chips are taken from storyboard.md — no extra numbers. */

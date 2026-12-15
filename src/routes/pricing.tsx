@@ -59,13 +59,13 @@ function PricingPage() {
       <section className="section plans">
         <div className="wrap">
           <header className="plans-hero">
-            <p className="eyebrow">TerraVine · Insight</p>
+            <p className="eyebrow">Don Vinote · Insight</p>
             <h1>
               Your lab reports, <br className="plans-break" />
               turned into a <span className="plans-gold">full nutrient plan.</span>
             </h1>
             <p className="plans-lead">
-              Upload finished petiole and soil lab reports from any lab. TerraVine reads them, and Insight unlocks the full nutrient plan on the Apply and Plan tabs: every nutrient, by growth stage, per varietal.
+              Upload finished petiole and soil lab reports from any lab. Don Vinote reads them, and Insight unlocks the full nutrient plan on the Apply and Plan tabs: every nutrient, by growth stage, per varietal.
             </p>
             <p className="plans-callout">
               We read finished lab reports. <span className="plans-gold">We don’t sample or test.</span>
@@ -144,7 +144,7 @@ function PricingPage() {
             <div>
               <h2>How sample reads work</h2>
               <p>
-                A sample read is TerraVine reading one finished petiole or soil lab report you upload, from any lab, and putting it to work in your plan.
+                A sample read is Don Vinote reading one finished petiole or soil lab report you upload, from any lab, and putting it to work in your plan.
               </p>
             </div>
             <ol>
